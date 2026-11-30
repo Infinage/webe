@@ -1,0 +1,70 @@
+<!-- https://cssbattle.dev/play/IliOlRSdOvAmbti4hgiq -->
+<div class="container">
+  <div class="left">
+    <div class="right-border-line"></div>
+  </div>
+  <div class="right">
+    <div class="semi"></div>
+  </div>
+</div>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    height: 100%;
+  }
+
+  body {
+    height: 100%;
+    background-color: #F2EAA8;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .container {
+    display: flex;
+    height: 220px;
+    width: 200px;
+    align-items: center;
+
+    .left {
+      border: 20px solid #411C56;
+      height: 170px;
+      width: 45%;
+      border-right: none;
+      z-index: 10;
+
+      .right-border-line {
+        height: 100%;
+        width: 20px;
+        background-color: #F2EAA8;
+        margin-left: 100%;
+      }
+    }
+
+    .right {
+      border: 20px solid #411C56;
+      height: 100%;
+      width: 55%;
+      z-index: 0;
+
+      display: flex;
+      align-items: center;
+      justify-content: end;
+
+      .semi {
+        height: 100px;
+        aspect-ratio: 1/2;
+        border: 20px solid #411C56;
+        border-right: none;
+        border-radius: 999px 0 0 999px;
+      }
+    }
+  }
+</style>
