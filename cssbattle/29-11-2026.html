@@ -1,0 +1,49 @@
+<!-- https://cssbattle.dev/play/ldMDRGZ78mdN16SGyFSh -->
+<div class="circle"></div>
+<div class="location">
+  <div class="circle"></div>
+</div>
+<div class="circle"></div>
+<style>
+  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  height: 100%;
+  background-color: #222730;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+
+.circle {
+  height: 40px;
+  aspect-ratio: 1/1;
+  border-radius: 100%;
+  background-color: #B1B34C;
+}
+
+.location {
+  height: 150px;
+  aspect-ratio: 1/1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #B1B34C;
+  border-radius: 50% 50% 0 50%;
+  rotate: 45deg;
+
+  .circle {
+    background-color: #222730;
+  }
+}
+</style>
