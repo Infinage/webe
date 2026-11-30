@@ -1,0 +1,64 @@
+<!-- https://cssbattle.dev/play/vZUL2gpDIWTYD0imDvcJ -->
+<div class="container">
+  <div class="line"></div>
+  <div class="eye-container">
+    <div class="eye"></div>
+    <div class="slit"></div>
+  </div>
+  <div class="line"></div>
+</div>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  height: 100%;
+  background-color: #0B1E41;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.line {
+  height: 20px;
+  width: 230px;
+  background-color: #8D3F63;
+
+  &:first-child {
+    translate: 0 2px;
+  }
+}
+
+.eye-container {
+  height: 115px;
+  width: 230px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+
+  .slit {
+    position: absolute;
+    background-color: #0B1E41;
+    height: calc(100% - 2px);
+    translate: 0 1px;
+    width: 10px;
+  }
+
+  .eye {
+    background-color: #8D3F63;
+    border-radius: 100% 0;
+    width: 57%;
+    aspect-ratio: 1/1;
+    rotate: 45deg;
+  }
+}
+</style>
