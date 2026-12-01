@@ -1,0 +1,39 @@
+<!-- https://cssbattle.dev/play/47nRNMqhS0WnfqCHUX9W -->
+<div class="outer">
+  <div class="inner"></div>
+</div>
+<style>
+* {
+  --thickness: 40px;
+  --height: 200px;
+
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%; 
+}
+
+body {
+  height: 100%;
+  background-color: #B0BFDA;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .outer {
+    height: var(--height);
+    aspect-ratio: 1/1;
+    background-color: #DCD281;
+
+    .inner {
+      height: 100%; 
+      width: 70%;
+      border-right: solid var(--thickness) #323A6F;
+      border-top: solid var(--thickness) #323A6F;
+    }
+  }
+}
+</style>
