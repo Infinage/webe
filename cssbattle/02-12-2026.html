@@ -1,0 +1,49 @@
+<!-- https://cssbattle.dev/play/Qtlk0LoQocik610IUXKR -->
+<div class="dark"></div>
+<div class="light"></div>
+<div class="flex light"></div>
+<div class="dark"></div>
+<style>
+  * {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  height: 100%;
+  background-color: #C9B37B;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  div {
+    width: 200px;
+
+    &:nth-child(1), &:nth-child(4) {
+      height: 50px;
+    }
+
+    &:nth-child(2) {
+      height: 40px;
+    }
+  }
+
+  .dark {
+    background-color: #823D3D;
+  }
+
+  .light {
+    background-color: #FCFCFC;
+  }
+
+  .flex {
+    flex: 1;
+    width: 80px;
+  }
+}
+</style>
