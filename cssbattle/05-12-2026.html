@@ -1,0 +1,57 @@
+<!-- https://cssbattle.dev/play/VG32AITqWJtICV10YUPG -->
+<div class="square"></div>
+<div class="square"></div>
+<div class="square"></div>
+<div class="square"></div>
+<div class="vertical"></div>
+<div class="horizontal"></div>
+<style>
+  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+  --size: 40px;
+}
+
+html {
+  height: 100%;
+  padding: 10px;
+}
+
+body {
+  height: 100%;
+  background-color: #3A2568;
+
+  position: relative;
+
+  display: grid;
+  align-items: center;
+  justify-content: space-between;
+  grid-template-columns: auto auto;
+  gap: 200px 0;
+}
+
+.square {
+  aspect-ratio: 1/1;
+  height: var(--size);
+  background-color: #9D92C8;
+}
+
+div:not(.square) {
+  position: absolute;
+  background-color: #9D92C8;
+  inset: 50% 50%;
+  translate: -50% -50%;
+
+  &.vertical {
+    height: 100%;
+    width: calc(var(--size) * 2);
+  }
+
+  &.horizontal {
+    width: 100%;
+    height: calc(var(--size) * 2);
+  }
+}
+</style>
