@@ -1,0 +1,59 @@
+<!-- https://cssbattle.dev/play/85FudUNXZ1CMStJib2bb -->
+<div class="container">
+  <div class="tall green"></div>
+  <div class="short white"></div>
+  <div class="short green"></div>
+  <div class="short white"></div>
+  <div class="tall green"></div>
+</div>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+  --height-tall: 180px;
+  --height-short: 80px;
+  --width: 40px;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  height: 100%;
+  background-color: #394257;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  .container {
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    gap: 20px;
+
+    div {
+      width: var(--width);
+    }
+
+    .green {
+      background-color: #668884;
+    }
+
+    .white {
+      background-color: #EED9D9;
+    }
+
+    .tall {
+      height: var(--height-tall);
+    }
+
+    .short {
+      height: var(--height-short);
+    }
+  }
+}
+</style>
