@@ -1,0 +1,73 @@
+<!--https://cssbattle.dev/play/q9ODXiCy42h07HPpCeqO-->
+<div class="container">
+  <div class="semi"></div>
+  <div class="semi"></div>
+  <div class="semi"></div>
+  <div class="semi"></div>
+</div>
+<style>
+  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+  --container-size: 110px;
+  --semi-size: 60px;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  height: 100%;
+  background-color: #ED6A9D;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  .container {
+    height: var(--container-size);
+    aspect-ratio: 1/1;
+    position: relative;
+    rotate: 45deg;
+  }
+
+  .semi {
+    position: absolute;
+    background-color: #605BA5;
+
+    &:nth-child(1) {
+      width: var(--semi-size);
+      aspect-ratio: 2/1;
+      inset: 0 auto auto 50%;
+      translate: -50% 0;
+      border-radius: 0 0 999px 999px;
+    }
+
+    &:nth-child(2) {
+      height: var(--semi-size);
+      aspect-ratio: 1/2;
+      inset: 50% 0 auto auto;
+      translate: 0 -50%;
+      border-radius: 999px 0 0 999px;
+    }
+
+    &:nth-child(3) {
+      width: var(--semi-size);
+      aspect-ratio: 2/1;
+      inset: auto auto 0 50%;
+      translate: -50% 0;
+      border-radius: 999px 999px 0 0;
+    }
+
+    &:nth-child(4) {
+      height: var(--semi-size);
+      aspect-ratio: 1/2;
+      inset: 50% auto auto 0;
+      translate: 0 -50%;
+      border-radius: 0 999px 999px 0;
+    }
+  }
+}
+</style>
